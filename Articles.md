@@ -1,0 +1,5 @@
+- [Brazilian TDPs 2022](https://github.com/RoboCupAtHomeLatinAmerica/2022_SaoBernardoDoCampo/tree/main/TDPs)
+- [Brazilian TDPs 2023](https://github.com/RoboCupAtHomeLatinAmerica/2023_Salvador/tree/main/TDPs)
+- [BRAHUR/BRASERO 2019](https://fei.edu.br/brahurbrasero2019/Proceedings_BRAHUR_BRASERO_2019.pdf)
+- [BRAHUR/BRASERO 2021](https://www.even3.com.br/anais/brahurbrasero/)
+- [BRAHUR/BRASERO 2024]()
