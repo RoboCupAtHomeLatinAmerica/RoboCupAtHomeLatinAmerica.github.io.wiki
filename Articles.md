@@ -3,3 +3,4 @@
 - [BRAHUR/BRASERO 2019](https://fei.edu.br/brahurbrasero2019/Proceedings_BRAHUR_BRASERO_2019.pdf)
 - [BRAHUR/BRASERO 2021](https://www.even3.com.br/anais/brahurbrasero/)
 - [BRAHUR/BRASERO 2024]()
+- [Robot World Cup conference series](https://link.springer.com/conference/robocup)
